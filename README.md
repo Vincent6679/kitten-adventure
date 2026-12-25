@@ -6,7 +6,7 @@
 
 **[点这里直接玩《小猫冒险岛》](https://vincent6679.github.io/kitten-adventure/)**
 
-用手机、平板或电脑打开上面的链接即可，不用登录或安装。也可以[下载游戏文件](https://github.com/Vincent6679/kitten-adventure/raw/refs/heads/main/index.html)，用浏览器打开，离线玩。
+用手机、平板或电脑打开上面的链接即可，不用登录或安装。也可以[下载游戏文件](https://github.com/Vincent6679/kitten-adventure/raw/c3a9ef9329e937769a9ce43474c3ec8460ae715d/index.html)，用浏览器打开，离线玩。
 
 - 52 张地图，312 关，共 936 轮。每关 3 轮，可以直接选喜欢的关卡。
 - 第 121 到 180 关包括 20 关语文、20 关英语和 20 关推理。去墨香书院读故事，去珊瑚海听对话，去宝石洞找钥匙。英语可慢速朗读。
